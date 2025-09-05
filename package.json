@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/OneSecond-team-project/",
+    "build": "vite build --base=/fson122_html-css_Aida-Zborovska/",
     "preview": "vite preview"
   },
   "devDependencies": {
